@@ -1,0 +1,6 @@
+@Razorpay_Poc_HostAddress = http://localhost:5200
+
+GET {{Razorpay_Poc_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
