@@ -1,0 +1,26 @@
+
+
+CREATE TABLE Orders (
+    Id INT IDENTITY PRIMARY KEY,
+    OrderId VARCHAR(100),
+    Amount DECIMAL(10,2),
+    Currency VARCHAR(10),
+    Status VARCHAR(20), -- Created, Paid, Failed
+    CreatedAt DATETIME DEFAULT GETDATE()
+);
+
+
+CREATE TABLE Payments (
+    Id INT IDENTITY PRIMARY KEY,
+    OrderId VARCHAR(100),
+    PaymentId VARCHAR(100),
+    Signature VARCHAR(200),
+    Status VARCHAR(20),
+    CreatedAt DATETIME DEFAULT GETDATE()
+);
+
+
+select * from Orders
+
+
+select * from Payments

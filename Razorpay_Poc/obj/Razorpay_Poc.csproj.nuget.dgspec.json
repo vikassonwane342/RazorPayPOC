@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Source\\Razorpay_Poc\\Razorpay_Poc\\Razorpay_Poc.csproj": {}
+    "D:\\Source\\RazorPayPOC\\Razorpay_Poc\\Razorpay_Poc.csproj": {}
   },
   "projects": {
-    "D:\\Source\\Razorpay_Poc\\Razorpay_Poc\\Razorpay_Poc.csproj": {
+    "D:\\Source\\RazorPayPOC\\Razorpay_Poc\\Razorpay_Poc.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Source\\Razorpay_Poc\\Razorpay_Poc\\Razorpay_Poc.csproj",
+        "projectUniqueName": "D:\\Source\\RazorPayPOC\\Razorpay_Poc\\Razorpay_Poc.csproj",
         "projectName": "Razorpay_Poc",
-        "projectPath": "D:\\Source\\Razorpay_Poc\\Razorpay_Poc\\Razorpay_Poc.csproj",
+        "projectPath": "D:\\Source\\RazorPayPOC\\Razorpay_Poc\\Razorpay_Poc.csproj",
         "packagesPath": "C:\\Users\\Vikas-Sonwane\\.nuget\\packages\\",
-        "outputPath": "D:\\Source\\Razorpay_Poc\\Razorpay_Poc\\obj\\",
+        "outputPath": "D:\\Source\\RazorPayPOC\\Razorpay_Poc\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
